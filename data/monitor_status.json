@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T18:49:18-05:00",
+  "checked_at": "2026-12-04T08:24:40-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
@@ -100,23 +100,7 @@
       "offers_found": 0
     }
   ],
-  "alerts": [
-    {
-      "tipo": "nueva",
-      "modelo": "Nissan VIGENCIA: 2 DE DICIEMBRE DE 2026 AL 31 DE DICIEMBRE DE 2026",
-      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-diciembre-2026.html"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Nissan VIGENCIA: 2 DE OCTUBRE DE 2026 AL 31 DE OCTUBRE DE 2026",
-      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-octubre-2026.html"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Nissan VIGENCIA: 4 DE NOVIEMBRE DE 2026 AL 30 DE NOVIEMBRE DE 2026",
-      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-noviembre-2026.html"
-    }
-  ],
+  "alerts": [],
   "offers_detected": 22,
   "offers_catalogued": 24,
   "errors": 9,

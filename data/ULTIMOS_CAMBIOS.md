@@ -1,12 +1,7 @@
-# Radar automático — 2026-12-03T18:49:18-05:00
+# Radar automático — 2026-12-04T08:24:40-05:00
 
 Fuentes consultadas: 14; ofertas detectadas: 22; errores: 9.
 
 **IMPORTANTE:** el rastreador es un sistema de descubrimiento y contraste documental; aprobación crediticia, inventario y retoma no están confirmados.
 
-
-- **nueva**: Nissan VIGENCIA: 2 DE DICIEMBRE DE 2026 AL 31 DE DICIEMBRE DE 2026 — https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-diciembre-2026.html
-
-- **modificada**: Nissan VIGENCIA: 2 DE OCTUBRE DE 2026 AL 31 DE OCTUBRE DE 2026 — https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-octubre-2026.html
-
-- **modificada**: Nissan VIGENCIA: 4 DE NOVIEMBRE DE 2026 AL 30 DE NOVIEMBRE DE 2026 — https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-noviembre-2026.html
+No hay cambios comerciales alertables (o es la primera ejecución).
