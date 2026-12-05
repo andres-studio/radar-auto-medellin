@@ -1,4 +1,4 @@
-# Radar automático — 2026-12-05T08:03:49-05:00
+# Radar automático — 2026-12-05T17:48:48-05:00
 
 Fuentes consultadas: 14; ofertas detectadas: 22; errores: 9.
 
