@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T08:22:30-05:00",
+  "checked_at": "2026-12-07T18:08:15-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
@@ -61,7 +61,7 @@
       "name": "Kia Armotor — campañas",
       "url": "https://armotorkia.com/noticias/legales-campanas-diciembre-2026",
       "ok": false,
-      "message": "HTTPError: 404 Client Error: Not Found for url: https://armotorkia.com/noticias/legales-campanas-diciembre-2026",
+      "message": "ValueError: Página accesible; extractor sin campañas identificables",
       "offers_found": 0
     },
     {
