@@ -228,5 +228,45 @@
         "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-diciembre-2026.html"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-10T18:25:16-05:00",
+    "eventos": [
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Sonic 2027",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Spark EUV 2026",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Captiva EV 2026",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Captiva PHEV 2026",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Onix 2027",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Spark EUV 2026",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Tracker 2027",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      }
+    ]
   }
 ]
