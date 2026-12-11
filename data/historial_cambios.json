@@ -268,5 +268,60 @@
         "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-11T18:12:25-05:00",
+    "eventos": [
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 1. IDENTIFICACIÓN DEL ORGANIZADOR",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 2. Bono de descuento de hasta $15.000.000",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 2. MARCO NORMATIVO APLICABLE",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 3. DEFINICIONES",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 3. Tasa de financiación preferencial desde el 0%",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 4. OBJETO DE LA PROMOCIÓN",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 4. Ruleta de premios",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 5. Beneficio Gopass – (Bogotá)",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 6. MECÁNICA Y CONDICIONES DE PARTICIPACIÓN",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Kia Autoland 7. Planes de financiación y asesoría comercial",
+        "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
+      }
+    ]
   }
 ]
