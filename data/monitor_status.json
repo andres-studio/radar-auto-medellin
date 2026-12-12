@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T18:12:25-05:00",
+  "checked_at": "2026-12-12T08:20:28-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
@@ -33,7 +33,7 @@
       "name": "Renault — legales oficiales",
       "url": "https://www.renault.com.co/legales.html",
       "ok": false,
-      "message": "ValueError: HTML demasiado grande",
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.renault.com.co/legales.html",
       "offers_found": 0
     },
     {
@@ -100,58 +100,7 @@
       "offers_found": 0
     }
   ],
-  "alerts": [
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 1. IDENTIFICACIÓN DEL ORGANIZADOR",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 2. Bono de descuento de hasta $15.000.000",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 2. MARCO NORMATIVO APLICABLE",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 3. DEFINICIONES",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 3. Tasa de financiación preferencial desde el 0%",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 4. OBJETO DE LA PROMOCIÓN",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 4. Ruleta de premios",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 5. Beneficio Gopass – (Bogotá)",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 6. MECÁNICA Y CONDICIONES DE PARTICIPACIÓN",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    },
-    {
-      "tipo": "modificada",
-      "modelo": "Kia Autoland 7. Planes de financiación y asesoría comercial",
-      "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
-    }
-  ],
+  "alerts": [],
   "offers_detected": 7,
   "offers_catalogued": 24,
   "errors": 10,
