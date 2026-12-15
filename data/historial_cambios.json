@@ -323,5 +323,15 @@
         "fuente": "https://kia.autoland.com.co/terminos-y-condiciones"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-15T04:59:02-05:00",
+    "eventos": [
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Sonic 2027",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      }
+    ]
   }
 ]
