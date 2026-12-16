@@ -1,8 +1,7 @@
-# Radar automático — 2026-12-15T04:59:02-05:00
+# Radar automático — 2026-12-16T00:52:26-05:00
 
 Fuentes consultadas: 14; ofertas detectadas: 7; errores: 10.
 
 **IMPORTANTE:** el rastreador es un sistema de descubrimiento y contraste documental; aprobación crediticia, inventario y retoma no están confirmados.
 
-
-- **modificada**: Chevrolet Sonic 2027 — https://www.gmfinancial.com.co/es-co/inicio/promociones.html
+No hay cambios comerciales alertables (o es la primera ejecución).
