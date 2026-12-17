@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T21:17:15-05:00",
+  "checked_at": "2026-12-17T12:52:59-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
@@ -33,7 +33,7 @@
       "name": "Renault — legales oficiales",
       "url": "https://www.renault.com.co/legales.html",
       "ok": false,
-      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.renault.com.co/legales.html",
+      "message": "ValueError: HTML demasiado grande",
       "offers_found": 0
     },
     {
@@ -89,7 +89,7 @@
       "name": "Renault Casa Británica — promociones",
       "url": "https://casabritanica.com.co/promociones",
       "ok": false,
-      "message": "ValueError: Página accesible; extractor sin campañas identificables",
+      "message": "ConnectionError: HTTPSConnectionPool(host='casabritanica.com.co', port=443): Max retries exceeded with url: /promociones (Caused by NameResolutionError(\"HTTPSConnectio",
       "offers_found": 0
     },
     {
