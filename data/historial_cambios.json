@@ -333,5 +333,25 @@
         "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
       }
     ]
+  },
+  {
+    "fecha": "2026-12-21T16:00:14-05:00",
+    "eventos": [
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Sonic 2027",
+        "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet Ofertas y Oportunidades Chevrolet",
+        "fuente": "https://www.chevrolet.com.co/ofertas-oportunidades"
+      },
+      {
+        "tipo": "modificada",
+        "modelo": "Chevrolet ¿TE GUSTÓ?",
+        "fuente": "https://www.chevrolet.com.co/ofertas-oportunidades"
+      }
+    ]
   }
 ]

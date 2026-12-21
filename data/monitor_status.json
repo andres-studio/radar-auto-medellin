@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T19:50:43-05:00",
+  "checked_at": "2026-12-21T16:00:14-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
@@ -18,9 +18,9 @@
     {
       "name": "Chevrolet — oportunidades",
       "url": "https://www.chevrolet.com.co/ofertas-oportunidades",
-      "ok": true,
-      "message": "2 ofertas o pistas extraídas",
-      "offers_found": 2
+      "ok": false,
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.chevrolet.com.co/ofertas-oportunidades",
+      "offers_found": 0
     },
     {
       "name": "Nissan — beneficios nacionales",
@@ -95,14 +95,30 @@
     {
       "name": "Chevrolet Sonic — precio publicado",
       "url": "https://www.chevrolet.com.co/camionetas/sonic",
-      "ok": true,
-      "message": "0 ofertas o pistas extraídas",
+      "ok": false,
+      "message": "HTTPError: 403 Client Error: Forbidden for url: https://www.chevrolet.com.co/camionetas/sonic",
       "offers_found": 0
     }
   ],
-  "alerts": [],
-  "offers_detected": 7,
+  "alerts": [
+    {
+      "tipo": "modificada",
+      "modelo": "Chevrolet Sonic 2027",
+      "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+    },
+    {
+      "tipo": "modificada",
+      "modelo": "Chevrolet Ofertas y Oportunidades Chevrolet",
+      "fuente": "https://www.chevrolet.com.co/ofertas-oportunidades"
+    },
+    {
+      "tipo": "modificada",
+      "modelo": "Chevrolet ¿TE GUSTÓ?",
+      "fuente": "https://www.chevrolet.com.co/ofertas-oportunidades"
+    }
+  ],
+  "offers_detected": 5,
   "offers_catalogued": 24,
-  "errors": 10,
+  "errors": 12,
   "first_run": false
 }
