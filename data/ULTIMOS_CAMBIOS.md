@@ -1,6 +1,6 @@
-# Radar automático — 2026-12-21T16:00:14-05:00
+# Radar automático — 2026-12-21T22:16:29-05:00
 
-Fuentes consultadas: 14; ofertas detectadas: 5; errores: 12.
+Fuentes consultadas: 14; ofertas detectadas: 7; errores: 10.
 
 **IMPORTANTE:** el rastreador es un sistema de descubrimiento y contraste documental; aprobación crediticia, inventario y retoma no están confirmados.
 
