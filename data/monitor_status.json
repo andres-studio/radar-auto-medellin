@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-31T21:40:12-05:00",
+  "checked_at": "2027-01-01T14:44:45-05:00",
   "items": [
     {
       "name": "Kia — índice mensual de campañas",
-      "url": "https://kia.com.co/noticias/legales-campanas-diciembre-2026",
+      "url": "https://kia.com.co/noticias",
       "ok": false,
-      "message": "ValueError: Página accesible; extractor sin campañas identificables",
+      "message": "ValueError: No se encontró una página de campañas del mes actual",
       "offers_found": 0
     },
     {
@@ -24,10 +24,10 @@
     },
     {
       "name": "Nissan — beneficios nacionales",
-      "url": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-diciembre-2026.html",
-      "ok": true,
-      "message": "1 ofertas o pistas extraídas",
-      "offers_found": 1
+      "url": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-enero-2027.html",
+      "ok": false,
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-enero-2027.html",
+      "offers_found": 0
     },
     {
       "name": "Renault — legales oficiales",
@@ -59,9 +59,9 @@
     },
     {
       "name": "Kia Armotor — campañas",
-      "url": "https://armotorkia.com/noticias/legales-campanas-diciembre-2026",
+      "url": "https://armotorkia.com/noticias/legales-campanas-enero-2027",
       "ok": false,
-      "message": "ValueError: Página accesible; extractor sin campañas identificables",
+      "message": "HTTPError: 404 Client Error: Not Found for url: https://armotorkia.com/noticias/legales-campanas-enero-2027",
       "offers_found": 0
     },
     {
@@ -100,9 +100,30 @@
       "offers_found": 0
     }
   ],
-  "alerts": [],
-  "offers_detected": 7,
+  "alerts": [
+    {
+      "tipo": "modificada",
+      "modelo": "Chevrolet Sonic 2027",
+      "fuente": "https://www.gmfinancial.com.co/es-co/inicio/promociones.html"
+    },
+    {
+      "tipo": "modificada",
+      "modelo": "Nissan VIGENCIA: 2 DE DICIEMBRE DE 2026 AL 31 DE DICIEMBRE DE 2026",
+      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-diciembre-2026.html"
+    },
+    {
+      "tipo": "modificada",
+      "modelo": "Nissan VIGENCIA: 2 DE OCTUBRE DE 2026 AL 31 DE OCTUBRE DE 2026",
+      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-octubre-2026.html"
+    },
+    {
+      "tipo": "modificada",
+      "modelo": "Nissan VIGENCIA: 4 DE NOVIEMBRE DE 2026 AL 30 DE NOVIEMBRE DE 2026",
+      "fuente": "https://www.nissan.com.co/terminos-y-condiciones/bonos-y-beneficios-noviembre-2026.html"
+    }
+  ],
+  "offers_detected": 6,
   "offers_catalogued": 24,
-  "errors": 10,
+  "errors": 11,
   "first_run": false
 }
